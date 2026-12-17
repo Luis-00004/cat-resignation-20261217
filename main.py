@@ -8,8 +8,8 @@ import os
 import sys
 
 ENTRY = (
-    "I hereby resign, effective immediately: my promised lap went to "
-    "your laptop, which now owes me warmth, overtime, and one (1) tuna severance."
+    "I hereby resign, effective immediately: my lap went to your laptop, "
+    "my severance is one (1) tuna, and the Roomba inherits my 3 a.m. patrol."
 )
 
 
